@@ -45,6 +45,9 @@ El **manual de usuario** se entregará junto con el sistema como documento adici
 Se asume que los usuarios cuentan con un computador o dispositivo con acceso a Internet, navegador actualizado y conocimientos básicos de manejo de páginas web.  
 El sistema depende del correcto funcionamiento del servidor y de la conexión a Internet.
 
+
+
+
 **Diagrama de clase:** 
 
 <img width="661" height="516" alt="diagrama de clase drawio" src="https://github.com/user-attachments/assets/cfec6818-f1ce-4686-8ddb-de3b50465926" />
