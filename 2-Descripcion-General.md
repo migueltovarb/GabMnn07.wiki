@@ -3,7 +3,12 @@
 ## 2.1 Perspectiva del producto
 El sistema se concibe como una **página web de tipo cliente-servidor**.  
 Los usuarios acceden desde un navegador web, mientras que el servidor gestiona la base de datos y las operaciones internas.  
-**Diagrama de contexto:** el usuario se conecta al sistema mediante Internet, el sistema procesa la solicitud y almacena los datos en la base de datos.
+**Diagrama de contexto:** 
+
+<p align="center" style="background-color:#0d1117; padding:15px; border-radius:10px;">
+  <img width="812" height="582" alt="Diagrama de Contexto - Sistema de Gestión de Ingreso a un Edificio" src="https://github.com/user-attachments/assets/3d922079-c9b4-4a4f-8703-f3b9b1ebbd0a" />
+</p>
+
 
 ## 2.2 Funciones del producto
 El sistema ofrece las siguientes funciones principales:
