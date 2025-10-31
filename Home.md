@@ -19,7 +19,7 @@
 
 - [1. Introducción](./1-Introduccion)
 - [2. Descripción General](./2-Descripcion-General)
-- [3. Requerimientos Técnicos del Sistema](./3-Requerimientos-Técnicos-del-Sistema)
+- [3. Requerimientos Técnicos del Sistema](3.-Requerimientos-Técnicos-del-Sistema)
 - [4. Características del Sistema](4.-CARACTERISTICAS-DEL-SISTEMA)
 
 
