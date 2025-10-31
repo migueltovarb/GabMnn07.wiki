@@ -19,7 +19,7 @@
 
 - [1. Introducción](./1-Introduccion)
 - [2. Descripción General](./2-Descripcion-General)
-- [3. Requerimientos de Interfaces Externas](./3-Requerimientos-Interfaces)
+- [3. Requerimientos Tecnicos del sistema](./3-Requerimientos-tecnicos-sistema)
 - [4. Características del Sistema](4.-CARACTERISTICAS-DEL-SISTEMA)
 
 
