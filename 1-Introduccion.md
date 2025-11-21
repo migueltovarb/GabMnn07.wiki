@@ -24,11 +24,18 @@ También ofrecerá un módulo de administración para gestionar usuarios, visita
 El usuario interactúa con la página web a través de un navegador; el sistema procesa la información en un servidor web y la almacena en una base de datos SQL.
 
 ## 1.5 Referencias
-- young, R. R. (2004). Requirements Engineering and Management for Software Development Projects. Artech House.
 
-- Django Software Foundation. (2025). Django Documentation – Introduction to Django Framework [Video]. YouTube. Recuperado de https://www.youtube.com/watch?v=F5mRW0jo-U4
+- Young, R. R. (2004). *Requirements Engineering and Management for Software Development Projects*. Artech House.
 
-- OpenAI. (2025). ChatGPT (versión GPT-5) [Asistente conversacional]. OpenAI. Recuperado de https://chat.openai.com/
+- Django Software Foundation. (2025). *Django Documentation – Introduction to Django Framework* [Video]. YouTube. Recuperado de https://www.youtube.com/watch?v=F5mRW0jo-U4
 
-- Anthropic. (2025). Claude 3.5 [Asistente de lenguaje basado en IA]. Anthropic. Recuperado de https://claude.ai
+- Tutorial adicional Django. (2023). *Learn Django in 20 Minutes!!* [Video]. YouTube. Recuperado de https://www.youtube.com/watch?v=nGIg40xs9e4
+
+- OpenAI. (2025). *ChatGPT* (versión GPT-5) [Asistente conversacional]. OpenAI. Recuperado de https://chat.openai.com/
+
+- Anthropic. (2025). *Claude 3.5* [Asistente de lenguaje basado en IA]. Anthropic. Recuperado de https://claude.ai
+
+- Python Software Foundation. (2025). *Python Documentation*. Python.org. Recuperado de https://docs.python.org/
+
+- Django Software Foundation. (2025). *Django Documentation – Official Documentation*. Django Project. Recuperado de https://docs.djangoproject.com/
 
