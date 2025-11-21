@@ -3,11 +3,17 @@
 ## 2.1 Perspectiva del producto
 El sistema se concibe como una **página web de tipo cliente-servidor**.  
 Los usuarios acceden desde un navegador web, mientras que el servidor gestiona la base de datos y las operaciones internas.  
-**Diagrama de contexto:** 
+## Diagrama de Contexto 
 
-<p align="center" style="background-color:#0d1117; padding:15px; border-radius:10px;">
-  <img width="812" height="582" alt="Diagrama de Contexto - Sistema de Gestión de Ingreso a un Edificio" src="https://github.com/user-attachments/assets/3d922079-c9b4-4a4f-8703-f3b9b1ebbd0a" />
-</p>
+```mermaid
+graph LR
+A[Visitante] -->|Solicita Ingreso| B(Sistema Gestión Edificio)
+C[Funcionario de Seguridad] -->|Valida Ingreso| B
+B -->|Registro de evento| D[(Base de Datos)]
+B -->|Notificación de resultado| A
+B -->|Informe de actividad| C
+```
+
 
 
 ## 2.2 Funciones del producto
@@ -50,9 +56,66 @@ Cada módulo representa las funciones principales descritas en el diagrama de cl
 - El sistema puede guardar, consultar o eliminar datos mediante los métodos `guardar()`, `consultar()` y `eliminar()` de la clase **BaseDatos**.  
 - Esta función garantiza la integridad de la información y el correcto funcionamiento del sistema.
 
-**Diagrama de clase:** 
+## Diagrama de Clases UML
 
-<img width="661" height="516" alt="diagrama de clase drawio" src="https://github.com/user-attachments/assets/cfec6818-f1ce-4686-8ddb-de3b50465926" />
+```mermaid
+classDiagram
+
+class Usuario {
+    +idUsuario
+    +nombre
+    +correo
+    +contrasena
+    +rol
+    +iniciarSesion()
+    +cerrarSesion()
+    +actualizarDatos()
+}
+
+class Administrador {
+    +idAdmin
+    +permisos
+    +generarReporte()
+    +gestionarUsuarios()
+    +verRegistros()
+}
+
+class Recepcionista {
+    +idRecepcionista
+    +turno
+    +registrarIngreso()
+    +registrarSalida()
+    +consultarVisitante()
+}
+
+class Visitante {
+    +idVisitante
+    +nombre
+    +documento
+    +motivoVisita
+    +horaEntrada
+    +horaSalida
+    +registrarDatos()
+    +actualizarEstado()
+}
+
+class RegistroVisita {
+    +idRegistro
+    +fecha
+    +horaEntrada
+    +horaSalida
+    +estado
+    +motivoVisita
+    +crearRegistro()
+    +finalizarVisita()
+    +consultarRegistro()
+}
+
+Usuario <|-- Administrador
+Usuario <|-- Recepcionista
+Visitante "1" --> "0..*" RegistroVisita : genera
+Recepcionista "1" --> "0..*" RegistroVisita : registra
+```
 
 
 ## 2.3 Tipos de usuarios
