@@ -140,9 +140,20 @@ El usuario deberá iniciar sesión mediante un navegador web.
 En el menú principal podrá registrar visitantes, consultar registros anteriores y generar reportes.  
 El **manual de usuario** se entregará junto con el sistema como documento adicional.
 
-## 2.7 Supuestos o dependencias
-Se asume que los usuarios cuentan con un computador o dispositivo con acceso a Internet, navegador actualizado y conocimientos básicos de manejo de páginas web.  
-El sistema depende del correcto funcionamiento del servidor y de la conexión a Internet.
+## 2.7 Supuestos y Dependencias del Sistema
+
+- Se asume que el usuario cuenta con un computador con acceso a Internet.
+- El sistema se ejecuta en navegadores modernos compatibles con HTML5.
+- Los recepcionistas y administradores reciben capacitación básica para su uso.
+- El usuario posee credenciales válidas para ingresar al sistema.
+- Se asume que el edificio cuenta con una persona en recepción que registra los ingresos.
+- La disponibilidad del sistema depende del servidor web donde esté alojado.
+- Para el desarrollo se requiere:
+  - Python 3.10 o superior
+  - Django como framework backend
+  - Base de datos SQL
+- El sistema depende del correcto funcionamiento del servidor web, red local o servicio hosting.
+
 
 
 
